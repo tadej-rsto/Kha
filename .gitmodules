@@ -8,7 +8,7 @@
 	branch = main
 [submodule "Kore"]
 	path = Kore
-	url = https://github.com/Kode/Kore.git
+	url = git@github.com:tadej-rsto/Kore.git
 	branch = v2
 [submodule "Tools/linux_x64"]
 	path = Tools/linux_x64
